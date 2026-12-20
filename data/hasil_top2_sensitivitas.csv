@@ -1,0 +1,10 @@
+Skenario,Zona_Prioritas_1,Zona_Prioritas_2
+Bobot Awal,PJME,DOM
+C1_Ramalan_Beban_Puncak -20%,PJME,DOM
+C1_Ramalan_Beban_Puncak +20%,PJME,DOM
+C2_Pertumbuhan_Beban -20%,PJME,DOM
+C2_Pertumbuhan_Beban +20%,PJME,DOM
+C3_Rasio_Puncak_Rata_rata -20%,PJME,DOM
+C3_Rasio_Puncak_Rata_rata +20%,PJME,DOM
+C4_MAPE -20%,PJME,DOM
+C4_MAPE +20%,PJME,DOM

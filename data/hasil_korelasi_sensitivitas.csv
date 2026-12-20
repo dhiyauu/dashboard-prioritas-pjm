@@ -1,0 +1,10 @@
+Skenario,Spearman,P_value
+Bobot Awal,1.0,0.0
+C1_Ramalan_Beban_Puncak -20%,0.942857142857143,0.004804664723032055
+C1_Ramalan_Beban_Puncak +20%,1.0,0.0
+C2_Pertumbuhan_Beban -20%,1.0,0.0
+C2_Pertumbuhan_Beban +20%,0.942857142857143,0.004804664723032055
+C3_Rasio_Puncak_Rata_rata -20%,1.0,0.0
+C3_Rasio_Puncak_Rata_rata +20%,1.0,0.0
+C4_MAPE -20%,1.0,0.0
+C4_MAPE +20%,1.0,0.0
