@@ -57,7 +57,7 @@ with st.sidebar:
     st.caption("Tugas Besar Sistem Pendukung Keputusan")
     st.caption("Metode: AHP · TOPSIS · ELECTRE I")
 
-st.markdown("<div class='hero'><h1> P J M  E L E C T R I C I T Y  L O A D  A N A L Y T I C S</h1><p>Dashboard prioritas penanganan beban puncak listrik pada enam zona PJM</p></div>", unsafe_allow_html=True)
+st.markdown("<div class='hero'><h1> PJM ELECTRICITY LOAD ANALYTICS</h1><p>Dashboard prioritas penanganan beban puncak listrik pada enam zona PJM</p></div>", unsafe_allow_html=True)
 
 # Helper for KPI cards
 def kpi(col, label, value, note=""):
